@@ -32,7 +32,7 @@
   },
   "keywords": ["discord", "bot", "42", "oauth2", "queernel"],
   "author": "Queernel Team",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "engines": {
     "node": ">=16.0.0",
     "npm": ">=8.0.0"
